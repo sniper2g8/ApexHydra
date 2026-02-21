@@ -5,8 +5,8 @@ Reads from Supabase PostgreSQL (configured via st.secrets).
 
 st.secrets format (.streamlit/secrets.toml):
     [supabase]
-    url = "https://YOUR_PROJECT_REF.supabase.co"
-    key = "YOUR_ANON_KEY"
+    url = "https://mqmbwvzihpzzbbzvbbsf.supabase.co"
+    key = "sb_publishable_221bDFf_eRM1SzlqXD1cSQ_rVAuvQ7H"
 """
 
 import streamlit as st
